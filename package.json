@@ -1,0 +1,9 @@
+{
+  "name": "sixfold-cube-solver",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:tables": "node scripts/build-tables.ts && node scripts/build-layers.ts",
+    "test": "node test/unit.ts && node test/verify.ts"
+  }
+}
