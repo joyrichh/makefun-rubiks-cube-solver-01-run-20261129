@@ -1,0 +1,164 @@
+{
+  "name": "make.fun two-phase 1.0.0",
+  "count": 30,
+  "histogram": {
+    "20": 1,
+    "21": 5,
+    "22": 24
+  },
+  "meanLength": 21.766666666666666,
+  "score": 585390,
+  "seconds": 1.927195473,
+  "cases": [
+    {
+      "index": 0,
+      "solutionLength": 22,
+      "points": 571.9008264462809
+    },
+    {
+      "index": 1,
+      "solutionLength": 21,
+      "points": 555.5555555555555
+    },
+    {
+      "index": 2,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 3,
+      "solutionLength": 22,
+      "points": 571.9008264462809
+    },
+    {
+      "index": 4,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 5,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 6,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 7,
+      "solutionLength": 21,
+      "points": 608.1632653061224
+    },
+    {
+      "index": 8,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 9,
+      "solutionLength": 22,
+      "points": 523.9669421487604
+    },
+    {
+      "index": 10,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 11,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 12,
+      "solutionLength": 22,
+      "points": 523.9669421487604
+    },
+    {
+      "index": 13,
+      "solutionLength": 22,
+      "points": 571.9008264462809
+    },
+    {
+      "index": 14,
+      "solutionLength": 22,
+      "points": 523.9669421487604
+    },
+    {
+      "index": 15,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 16,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 17,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 18,
+      "solutionLength": 22,
+      "points": 571.9008264462809
+    },
+    {
+      "index": 19,
+      "solutionLength": 20,
+      "points": 712.0000000000001
+    },
+    {
+      "index": 20,
+      "solutionLength": 22,
+      "points": 523.9669421487604
+    },
+    {
+      "index": 21,
+      "solutionLength": 22,
+      "points": 623.1404958677685
+    },
+    {
+      "index": 22,
+      "solutionLength": 22,
+      "points": 523.9669421487604
+    },
+    {
+      "index": 23,
+      "solutionLength": 21,
+      "points": 608.1632653061224
+    },
+    {
+      "index": 24,
+      "solutionLength": 22,
+      "points": 523.9669421487604
+    },
+    {
+      "index": 25,
+      "solutionLength": 22,
+      "points": 523.9669421487604
+    },
+    {
+      "index": 26,
+      "solutionLength": 22,
+      "points": 523.9669421487604
+    },
+    {
+      "index": 27,
+      "solutionLength": 21,
+      "points": 555.5555555555555
+    },
+    {
+      "index": 28,
+      "solutionLength": 22,
+      "points": 523.9669421487604
+    },
+    {
+      "index": 29,
+      "solutionLength": 21,
+      "points": 664.3990929705215
+    }
+  ]
+}

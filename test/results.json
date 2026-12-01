@@ -1,0 +1,216 @@
+{
+  "node": "v22.23.4",
+  "seedLabel": "sixfold-cube-verification-v1",
+  "count": 30,
+  "solved": 30,
+  "deterministic": true,
+  "histogram": {
+    "16": 3,
+    "17": 4,
+    "18": 15,
+    "19": 5,
+    "20": 3
+  },
+  "meanLength": 18.033333333333335,
+  "atMost18": 22,
+  "score": 762537,
+  "batches": [
+    {
+      "count": 10,
+      "firstSeconds": 26.347889670999997,
+      "repeatSeconds": 25.653979642
+    },
+    {
+      "count": 10,
+      "firstSeconds": 26.794361758000008,
+      "repeatSeconds": 26.019338743
+    },
+    {
+      "count": 10,
+      "firstSeconds": 20.07001150699999,
+      "repeatSeconds": 20.172968240000003
+    }
+  ],
+  "cases": [
+    {
+      "index": 0,
+      "scrambleLength": 17,
+      "solutionLength": 19,
+      "points": 698.6149584487534
+    },
+    {
+      "index": 1,
+      "scrambleLength": 16,
+      "solutionLength": 16,
+      "points": 812.5
+    },
+    {
+      "index": 2,
+      "scrambleLength": 18,
+      "solutionLength": 18,
+      "points": 832.0987654320987
+    },
+    {
+      "index": 3,
+      "scrambleLength": 17,
+      "solutionLength": 19,
+      "points": 698.6149584487534
+    },
+    {
+      "index": 4,
+      "scrambleLength": 18,
+      "solutionLength": 18,
+      "points": 832.0987654320987
+    },
+    {
+      "index": 5,
+      "scrambleLength": 18,
+      "solutionLength": 17,
+      "points": 908.6505190311419
+    },
+    {
+      "index": 6,
+      "scrambleLength": 18,
+      "solutionLength": 18,
+      "points": 832.0987654320987
+    },
+    {
+      "index": 7,
+      "scrambleLength": 17,
+      "solutionLength": 18,
+      "points": 755.5555555555557
+    },
+    {
+      "index": 8,
+      "scrambleLength": 18,
+      "solutionLength": 19,
+      "points": 767.3130193905816
+    },
+    {
+      "index": 9,
+      "scrambleLength": 16,
+      "solutionLength": 16,
+      "points": 812.5
+    },
+    {
+      "index": 10,
+      "scrambleLength": 18,
+      "solutionLength": 20,
+      "points": 712.0000000000001
+    },
+    {
+      "index": 11,
+      "scrambleLength": 18,
+      "solutionLength": 19,
+      "points": 767.3130193905816
+    },
+    {
+      "index": 12,
+      "scrambleLength": 16,
+      "solutionLength": 19,
+      "points": 634.349030470914
+    },
+    {
+      "index": 13,
+      "scrambleLength": 17,
+      "solutionLength": 17,
+      "points": 822.8373702422144
+    },
+    {
+      "index": 14,
+      "scrambleLength": 16,
+      "solutionLength": 18,
+      "points": 683.9506172839506
+    },
+    {
+      "index": 15,
+      "scrambleLength": 18,
+      "solutionLength": 18,
+      "points": 832.0987654320987
+    },
+    {
+      "index": 16,
+      "scrambleLength": 18,
+      "solutionLength": 20,
+      "points": 712.0000000000001
+    },
+    {
+      "index": 17,
+      "scrambleLength": 18,
+      "solutionLength": 18,
+      "points": 832.0987654320987
+    },
+    {
+      "index": 18,
+      "scrambleLength": 17,
+      "solutionLength": 17,
+      "points": 822.8373702422144
+    },
+    {
+      "index": 19,
+      "scrambleLength": 18,
+      "solutionLength": 18,
+      "points": 832.0987654320987
+    },
+    {
+      "index": 20,
+      "scrambleLength": 16,
+      "solutionLength": 16,
+      "points": 812.5
+    },
+    {
+      "index": 21,
+      "scrambleLength": 18,
+      "solutionLength": 18,
+      "points": 832.0987654320987
+    },
+    {
+      "index": 22,
+      "scrambleLength": 16,
+      "solutionLength": 18,
+      "points": 683.9506172839506
+    },
+    {
+      "index": 23,
+      "scrambleLength": 17,
+      "solutionLength": 18,
+      "points": 755.5555555555557
+    },
+    {
+      "index": 24,
+      "scrambleLength": 16,
+      "solutionLength": 18,
+      "points": 683.9506172839506
+    },
+    {
+      "index": 25,
+      "scrambleLength": 16,
+      "solutionLength": 18,
+      "points": 683.9506172839506
+    },
+    {
+      "index": 26,
+      "scrambleLength": 16,
+      "solutionLength": 18,
+      "points": 683.9506172839506
+    },
+    {
+      "index": 27,
+      "scrambleLength": 16,
+      "solutionLength": 17,
+      "points": 742.560553633218
+    },
+    {
+      "index": 28,
+      "scrambleLength": 16,
+      "solutionLength": 18,
+      "points": 683.9506172839506
+    },
+    {
+      "index": 29,
+      "scrambleLength": 18,
+      "solutionLength": 20,
+      "points": 712.0000000000001
+    }
+  ]
+}

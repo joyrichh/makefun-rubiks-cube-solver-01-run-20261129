@@ -1,0 +1,87 @@
+{
+  "node": "v24.22.1",
+  "score": 750346,
+  "baselineScore": 564967,
+  "durationsSeconds": [
+    28.901131936,
+    28.84100066
+  ],
+  "maxRssKiB": [
+    145840,
+    144912
+  ],
+  "deterministic": true,
+  "filePermissions": "entry and practice input read-only; output writable; no child-process permission",
+  "cases": [
+    {
+      "id": "i001",
+      "length": 16,
+      "points": 812.5,
+      "baselineLength": 21,
+      "baselinePoints": 555.5555555555555
+    },
+    {
+      "id": "i002",
+      "length": 19,
+      "points": 698.6149584487534,
+      "baselineLength": 22,
+      "baselinePoints": 571.9008264462809
+    },
+    {
+      "id": "i003",
+      "length": 20,
+      "points": 592,
+      "baselineLength": 22,
+      "baselinePoints": 523.9669421487604
+    },
+    {
+      "id": "i004",
+      "length": 19,
+      "points": 634.349030470914,
+      "baselineLength": 22,
+      "baselinePoints": 523.9669421487604
+    },
+    {
+      "id": "i005",
+      "length": 17,
+      "points": 908.6505190311418,
+      "baselineLength": 22,
+      "baselinePoints": 623.1404958677685
+    },
+    {
+      "id": "i006",
+      "length": 16,
+      "points": 812.5,
+      "baselineLength": 22,
+      "baselinePoints": 523.9669421487604
+    },
+    {
+      "id": "i007",
+      "length": 19,
+      "points": 634.349030470914,
+      "baselineLength": 22,
+      "baselinePoints": 523.9669421487604
+    },
+    {
+      "id": "i008",
+      "length": 18,
+      "points": 755.5555555555557,
+      "baselineLength": 22,
+      "baselinePoints": 571.9008264462809
+    },
+    {
+      "id": "i009",
+      "length": 18,
+      "points": 832.0987654320987,
+      "baselineLength": 22,
+      "baselinePoints": 623.1404958677685
+    },
+    {
+      "id": "i010",
+      "length": 17,
+      "points": 822.8373702422145,
+      "baselineLength": 21,
+      "baselinePoints": 608.1632653061224
+    }
+  ]
+}
